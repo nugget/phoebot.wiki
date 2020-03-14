@@ -16,5 +16,5 @@ text of the sign.  Within a few seconds, Phoebot will know that she has
 registered your mailbox and you will receive updates whenever another player
 leaves you mail.
 
-### Demonstration Video
-[![Demonstration Video](/images/mailbox-video-thumbnail.png)](https://youtu.be/N3fFs7afS14 "Phoenixcraft Post Office")
+### Demonstration Video (click to view)
+[[[/images/mailbox-video-thumbnail.png]]](https://youtu.be/N3fFs7afS14 "Phoenixcraft Post Office")
