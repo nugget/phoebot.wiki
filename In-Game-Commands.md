@@ -19,7 +19,7 @@ leaves you mail.
 #### Demonstration Video (click to view)
 [[[/images/mailbox-video-thumbnail.png]]](https://youtu.be/N3fFs7afS14 "Phoenixcraft Post Office")
 
-### Merchant Notifications (beta)
+## Merchant Notifications (beta)
 
 Similar to how you can set up mailbox chests, you can also place a container
 and then attach a sign that says "shop" to tell Phoebot that the container is
