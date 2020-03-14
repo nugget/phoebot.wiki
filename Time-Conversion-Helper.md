@@ -1,7 +1,8 @@
 Any time you write a date/time string in Discord, if it follows this strict
 format, Phoebot will helpfully follow up with time conversions to several other
 time zones which are relevant to our server users.  This makes it easier and
-less error-prone to announce upcoming server events.
+less error-prone to announce upcoming server events.  This works in any public
+or private Discord channel where Phoebot is listening.
 
 Just include a date-time in this form in your Discord message:
 
