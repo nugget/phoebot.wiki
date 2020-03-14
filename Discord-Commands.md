@@ -1,0 +1,1 @@
+Phoebot can do many clever things on the Discord chat server.
