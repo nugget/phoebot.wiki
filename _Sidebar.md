@@ -1,4 +1,3 @@
-* [Discord](https://discord.gg/N9d8eF)
-* [Application](https://forms.gle/X7kRSZWaaxjTktrv9)
-* [Subreddit](https://www.reddit.com/r/PhoenixcraftSMP/)
-* [Maps and Downloads](https://phoenixcraft-maps.macnugget.org)
+* [Discord Commands](https://github.com/nugget/phoebot/wiki/Discord-Commands)
+* [In-Game Commands](https://forms.gle/X7kRSZWaaxjTktrv9)
+
