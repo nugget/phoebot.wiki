@@ -17,4 +17,4 @@ registered your mailbox and you will receive updates whenever another player
 leaves you mail.
 
 ### Demonstration Video
-[![Demonstration Video](https://i9.ytimg.com/vi/N3fFs7afS14/mq3.jpg?sqp=CJWCsfMF&rs=AOn4CLBsKy0-1HDzaLCaHMa1LWFUY3ziQw)](https://youtu.be/N3fFs7afS14 "Phoenixcraft Post Office")
+[![Demonstration Video](mailbox-video-thumbnail.png)](https://youtu.be/N3fFs7afS14 "Phoenixcraft Post Office")
