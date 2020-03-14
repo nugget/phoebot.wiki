@@ -1,6 +1,6 @@
 Phoebot can do many clever things on the Discord chat server.
 
-#### Time Conversion Helper
+### Time Conversion Helper
 
 Any time you write a date/time string in Discord, if it follows this strict
 format, Phoebot will helpfully follow up with time conversions to several other
