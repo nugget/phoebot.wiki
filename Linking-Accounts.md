@@ -1,0 +1,1 @@
+Phoebot can notify you on Discord of in-game events that take place on the server.
