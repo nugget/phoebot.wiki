@@ -1,7 +1,7 @@
 Features:
 * [Discord](https://github.com/nugget/phoebot/wiki/Discord-Commands)
-* [In-Game](https://forms.gle/X7kRSZWaaxjTktrv9)
+* [In-Game](https://github.com/nugget/phoebot/wiki/In-Game-Commands)
 
 How Do I?
-* [Link Accounts[()
+* [Link Accounts](https://github.com/nugget/phoebot/wiki/Linking-Accounts)
 
