@@ -23,5 +23,6 @@ allow for special-handling of our favorite Australian users.
 
 It looks like this when you use the feature:
 
+[[images/time-format-example.png]]
 
 [an issue]: https://github.com/nugget/phoebot/issues
