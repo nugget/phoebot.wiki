@@ -1,5 +1,15 @@
 When you're playing Minecraft, Phoebot is always watching and available to help.
 
+## Points of Interest (POI)
+
+When you're out and about on the server and you find an interesting landmark you
+can tell Phoebot about it for future reference.  There are different types of POI
+and she cares about them all!
+
+```
+/tell Phoebot poi <type> <description>
+```
+
 ## Mailboxes and the Phoenixcraft Postal Service
 
 If you let Phoebot know that a specific chest or container is a mailbox for
