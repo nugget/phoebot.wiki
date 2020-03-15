@@ -16,3 +16,5 @@ message to Phoebot that says:
 
 This will link your Discord and Minecraft account so the bot knows how to reach
 you in both places.
+
+If you're playing on multiple Phoenixcraft servers, annoyingly you will have to do this on each server independently.  Hopefully in the future we can tie them all together so that this step will not be necessary.
