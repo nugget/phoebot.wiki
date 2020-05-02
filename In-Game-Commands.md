@@ -25,7 +25,10 @@ leaves you mail.
 
 Similar to how you can set up mailbox chests, you can also place a container
 and then attach a sign that says "shop" to tell Phoebot that the container is
-part of a store you have created.
+part of a store you have created.  Any other words you place on the sign will
+be used to describe the chest when Phoebot tells you about store activity.
+
+[[/images/example-shop-sign.png]]
 
 Once you've done this, Phoebot will notify you whenever another player makes
 a purchase from that container.
